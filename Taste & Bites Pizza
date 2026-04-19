@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Taste & Bites Pizza in Gujranwala. Explore signature pizzas, deals, drinks, and place your order online."
+  >
+  <title>Taste & Bites Pizza | Gujranwala</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Taste & Bites Pizza home">
+        <span class="brand__badge">TB</span>
+        <span class="brand__text">
+          <strong>Taste &amp; Bites Pizza</strong>
+          <small>Freshly baked in Gujranwala</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#admin">Admin</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <a class="pill-link" href="tel:03418407344">Call Now</a>
+        <button class="cart-trigger" id="cartTrigger" type="button" aria-label="Open cart">
+          Cart
+          <span id="cartCount" class="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero reveal" id="home">
+        <div class="hero__content">
+          <span class="eyebrow">Real flavor. Real fast delivery.</span>
+          <h1>Taste &amp; Bites Pizza</h1>
+          <p class="hero__tagline">
+            Crispy crusts, rich cheese pulls, and bold desi-inspired toppings made for lunch,
+            late-night cravings, and family feast nights.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#menu">Order Now</a>
+            <a class="btn btn--ghost" href="#deals">See Deals</a>
+          </div>
+
+          <div class="hero__highlights">
+            <article>
+              <strong>10+</strong>
+              <span>Signature pizzas &amp; premium crusts</span>
+            </article>
+            <article>
+              <strong>Fast</strong>
+              <span>Pickup and local delivery support</span>
+            </article>
+            <article>
+              <strong>Fresh</strong>
+              <span>Daily prep, cheesy bakes, bold sauces</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__card hero__card--main">
+            <img src="assets/hero-pizza.jpeg" alt="Taste & Bites signature pizza">
+          </div>
+          <div class="hero__card hero__card--float">
+            <span>Best seller</span>
+            <strong>T&amp;B Special</strong>
+            <small>From Rs. 530</small>
+          </div>
+          <div class="hero__card hero__card--stats">
+            <strong>Order by phone</strong>
+            <a href="tel:03418407344">0341-8407344</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-strip reveal">
+        <div class="service-strip__item">
+          <span>Fresh Dough</span>
+          <strong>Prepared daily for every bake</strong>
+        </div>
+        <div class="service-strip__item">
+          <span>Food Theme</span>
+          <strong>Bold red, black, and white premium finish</strong>
+        </div>
+        <div class="service-strip__item">
+          <span>Family Deals</span>
+          <strong>Combos built for groups and parties</strong>
+        </div>
+      </section>
+
+      <section class="featured reveal">
+        <div class="section-heading">
+          <span class="eyebrow">Featured picks</span>
+          <h2>Customer favorites ready to order</h2>
+          <p>Handpicked menu highlights with fast add-to-cart actions.</p>
+        </div>
+
+        <div class="featured-grid" id="featuredGrid"></div>
+      </section>
+
+      <section class="menu-section reveal" id="menu">
+        <div class="section-heading">
+          <span class="eyebrow">Menu</span>
+          <h2>Pizza, drinks, and family-friendly deals</h2>
+          <p>Choose a category, review sizes or prices, and add items straight into your cart.</p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Menu categories">
+            <button class="category-tab is-active" type="button" data-category="all">All</button>
+            <button class="category-tab" type="button" data-category="pizza">Pizzas</button>
+            <button class="category-tab" type="button" data-category="drink">Drinks</button>
+            <button class="category-tab" type="button" data-category="deal">Deals</button>
+          </div>
+
+          <button class="btn btn--dark" id="openCheckoutTop" type="button">Checkout</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </section>
+
+      <section class="poster-showcase reveal" id="deals">
+        <div class="poster-showcase__intro">
+          <span class="eyebrow">Authentic menu boards</span>
+          <h2>Real business visuals from Taste &amp; Bites Pizza</h2>
+          <p>
+            The storefront includes the business menu boards you shared so the website stays
+            grounded in the restaurant's real identity and pricing style.
+          </p>
+        </div>
+
+        <div class="poster-showcase__grid">
+          <figure class="poster-card">
+            <img src="assets/menu-board-main.jpeg" alt="Taste & Bites pizza menu board">
+            <figcaption>Pizza menu board</figcaption>
+          </figure>
+          <figure class="poster-card">
+            <img src="assets/menu-board-fastfood.jpeg" alt="Taste & Bites deals and fast food menu board">
+            <figcaption>Deals and drinks menu board</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="story reveal" id="about">
+        <div class="story__copy">
+          <span class="eyebrow">About us</span>
+          <h2>Built around cheesy comfort food and crowd-pleasing combos</h2>
+          <p>
+            Taste &amp; Bites Pizza serves Gujranwala with a menu made for everyday cravings:
+            classic pizzas, premium crusts, loaded sides, chilled drinks, and value deals that
+            work for students, families, and office orders.
+          </p>
+          <p>
+            The kitchen style blends fast service with generous toppings and familiar local
+            flavors, giving customers a reliable place to order something fresh, filling, and
+            easy to share.
+          </p>
+        </div>
+
+        <div class="story__visual">
+          <div class="story-card">
+            <img src="assets/premium-bonfire.jpeg" alt="Premium bonfire pizza">
+            <div>
+              <strong>Premium crust lineup</strong>
+              <span>Bonfire and Crown Crust options for bigger cravings.</span>
+            </div>
+          </div>
+          <div class="story-card story-card--accent">
+            <img src="assets/combo-deals.jpeg" alt="Taste & Bites combo deals">
+            <div>
+              <strong>Deals that move fast</strong>
+              <span>Family bundles and mixed combos designed for better value.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact reveal" id="contact">
+        <div class="section-heading">
+          <span class="eyebrow">Contact</span>
+          <h2>Visit, call, or send your order details</h2>
+          <p>Use the cart for a full order summary, or contact the shop directly for quick service.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Contact details</h3>
+            <ul class="contact-list">
+              <li>
+                <span>Phone</span>
+                <a href="tel:03418407344">0341-8407344</a>
+              </li>
+              <li>
+                <span>Address</span>
+                <p>Main Sheikhupura Road, Opposite 40 Futta Bazaar, Near Total Petrol Pump, Khiyali Bypass Gujranwala</p>
+              </li>
+              <li>
+                <span>Order flow</span>
+                <p>Add items to cart, review the order, and submit customer details before placing it.</p>
+              </li>
+            </ul>
+            <button class="btn btn--primary btn--block" id="openCheckoutContact" type="button">Start Your Order</button>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              title="Taste & Bites Pizza location map"
+              src="https://www.google.com/maps?q=Main%20Sheikhupura%20Road%2C%20Opposite%2040%20Futta%20Bazaar%2C%20Near%20Total%20Petrol%20Pump%2C%20Khiyali%20Bypass%20Gujranwala&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin reveal" id="admin">
+        <div class="section-heading">
+          <span class="eyebrow">Admin view</span>
+          <h2>Basic order dashboard</h2>
+          <p>This lightweight admin panel stores and shows orders in the browser using localStorage.</p>
+        </div>
+
+        <div class="admin-stats" id="adminStats"></div>
+        <div class="admin-orders" id="adminOrders"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Taste &amp; Bites Pizza</strong>
+        <p>Fresh pizzas, premium crusts, drinks, and value deals in Gujranwala.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+        <a href="#admin">Admin</a>
+      </div>
+    </footer>
+  </div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <div>
+        <span class="eyebrow">Your cart</span>
+        <h3>Order summary</h3>
+      </div>
+      <button class="icon-button" id="closeCart" type="button" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-drawer__body" id="cartItems"></div>
+
+    <div class="cart-drawer__footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">Rs. 0</strong>
+      </div>
+      <button class="btn btn--primary btn--block" id="checkoutButton" type="button">Proceed to checkout</button>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <section class="checkout-modal" id="checkoutModal" aria-hidden="true">
+    <div class="checkout-modal__header">
+      <div>
+        <span class="eyebrow">Checkout</span>
+        <h3>Confirm your order</h3>
+      </div>
+      <button class="icon-button" id="closeCheckout" type="button" aria-label="Close checkout">×</button>
+    </div>
+
+    <div class="checkout-modal__content">
+      <div class="checkout-summary">
+        <h4>Selected items</h4>
+        <div id="checkoutSummary"></div>
+        <div class="checkout-summary__total">
+          <span>Grand total</span>
+          <strong id="checkoutTotal">Rs. 0</strong>
+        </div>
+      </div>
+
+      <form class="checkout-form" id="orderForm">
+        <label>
+          Full name
+          <input id="customerName" name="name" type="text" placeholder="Enter customer name" required>
+        </label>
+
+        <label>
+          Phone number
+          <input id="customerPhone" name="phone" type="tel" placeholder="03xx-xxxxxxx" required>
+        </label>
+
+        <label>
+          Delivery address
+          <textarea id="customerAddress" name="address" rows="4" placeholder="House / street / area" required></textarea>
+        </label>
+
+        <button class="btn btn--primary btn--block" type="submit">Submit Order</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js" defer></script>
+</body>
